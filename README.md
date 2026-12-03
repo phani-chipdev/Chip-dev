@@ -6,7 +6,7 @@ Goal: Become a Design Verification Engineer
 
 ### Verilog Basics
 - [x] AND Gate
-- [ ] OR Gate
+- [x] OR Gate
 - [ ] NOT Gate
 - [ ] XOR Gate
 
