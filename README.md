@@ -8,7 +8,7 @@ Goal: Become a Design Verification Engineer
 - [x] AND Gate
 - [x] OR Gate
 - [x] NOT Gate
-- [ ] XOR Gate
+- [x] XOR Gate
 
 ### Combinational Logic
 - [ ] 2x1 MUX
