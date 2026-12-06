@@ -11,7 +11,7 @@ Goal: Become a Design Verification Engineer
 - [x] XOR Gate
 
 ### Combinational Logic
-- [ ] 2x1 MUX
+- [x] 2x1 MUX
 - [ ] 4x1 MUX
 - [ ] Decoder
 
