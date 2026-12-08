@@ -13,7 +13,7 @@ Goal: Become a Design Verification Engineer
 ### Combinational Logic
 - [x] 2x1 MUX
 - [x] 4x1 MUX
-- [ ] Decoder
+- [x] Decoder
 
 ### Sequential Logic
 - [ ] D Flip-Flop
